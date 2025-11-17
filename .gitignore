@@ -11,4 +11,5 @@
 *.sig
 
 pkg/
-src/
+venv/
+src/office31_local/
